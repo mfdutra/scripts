@@ -22,8 +22,8 @@ DURATION=5  # Duration per photo in seconds
 FADE_DURATION=0.5  # Cross-fade duration in seconds
 OUTPUT="slideshow_$(date +%Y%m%d_%H%M%S).mp4"
 TEMP_DIR="slideshow_temp_$$"
-RESOLUTION="1920:1080"  # Output resolution
-FPS=30  # Output frame rate
+RESOLUTION="${RESOLUTION:-1920:1080}"  # Output resolution (override via env)
+FPS="${FPS:-30}"  # Output frame rate (override via env)
 ZOOM_END=1.1875  # Zoom level reached at the end of each photo (1.0 = no zoom)
 SUPERSAMPLE=4  # Zoom is computed on a frame this many times larger than the output
 
