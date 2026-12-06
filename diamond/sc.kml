@@ -1,0 +1,942 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Diamond Aircraft Service Centers</name>
+    <Placemark>
+      <name>Diamond Aircraft Factory Maintenance</name>
+      <Point>
+        <coordinates>16.255528,47.842478,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Diamond Deutschland</name>
+      <Point>
+        <coordinates>8.646945,49.963446,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Diamond Service - Canada</name>
+      <Point>
+        <coordinates>-81.14907264,43.01898551,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Air Baltic</name>
+      <Point>
+        <coordinates>21.098104,56.520229,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>3M HAVACILIK LİMİTED ŞİRKETİ</name>
+      <Point>
+        <coordinates>29.01137322,40.23071421,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>info.voeslau@aac.at</name>
+      <Point>
+        <coordinates>16.251911,47.965299,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>info.linz@aac.at</name>
+      <Point>
+        <coordinates>14.186523,48.239964,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>info.graz@aac.at</name>
+      <Point>
+        <coordinates>15.445581,46.990477,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Absolute Aero Maintenance</name>
+      <Point>
+        <coordinates>-122.116628,37.660061,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Carver Aviation</name>
+      <Point>
+        <coordinates>74.592133,18.224554,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Craig McDonald</name>
+      <Point>
+        <coordinates>-3.374683,56.435605,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Advanced Aircraft Services</name>
+      <Point>
+        <coordinates>-76.2937032,40.1161311,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Aelo Maintenance</name>
+      <Point>
+        <coordinates>8.880872,46.162823,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>MX Aero Global</name>
+      <Point>
+        <coordinates>-118.1568724,33.8120081,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Jan Borowski</name>
+      <Point>
+        <coordinates>21.183722,52.074666,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Dominique AUBRY</name>
+      <Point>
+        <coordinates>2.648915,50.626002,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Jack Moshovis</name>
+      <Point>
+        <coordinates>115.88422629,-32.08590087,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Mark Wiseby</name>
+      <Point>
+        <coordinates>138.6369847,-34.78937639,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name />
+      <Point>
+        <coordinates>16.681075,49.794781,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Aeromaan S.A. de C.V.</name>
+      <Point>
+        <coordinates>-99.56898096,19.33366106,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Aeromot</name>
+      <Point>
+        <coordinates>-51.184739,-30.002436,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Aeromot</name>
+      <Point>
+        <coordinates>-43.962031,-19.84453764,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Mikko RIEPULA</name>
+      <Point>
+        <coordinates>25.69608812,61.1492382,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>aeroservice</name>
+      <Point>
+        <coordinates>14.170583,46.359581,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name />
+      <Point>
+        <coordinates>2.87224,42.733689,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Aerotours Technik GmbH</name>
+      <Point>
+        <coordinates>13.91408134,52.58597275,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Ferhat Tepe</name>
+      <Point>
+        <coordinates>27.011776,39.54859604,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Kenan Aslan</name>
+      <Point>
+        <coordinates>27.910037,41.128039,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>AFT Limited</name>
+      <Point>
+        <coordinates>-8.47854839,51.84929388,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Air Jihlava-Service s.r.o.</name>
+      <Point>
+        <coordinates>15.633416,49.422518,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Air Lloyd Aeroechnics GmbH</name>
+      <Point>
+        <coordinates>8.50934784,53.03571774,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Air Lloyd Aeroechnics GmbH</name>
+      <Point>
+        <coordinates>12.06123711,51.54838415,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Air Lloyd Aerotechnics GmbH</name>
+      <Point>
+        <coordinates>9.39256061,51.41959938,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Torbjörn Winsell</name>
+      <Point>
+        <coordinates>12.144428,57.659632,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Aircraft Service Center (Formerly Gibbs)</name>
+      <Point>
+        <coordinates>-117.1395079,32.8105981,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Aircraft Servicing Guernsey Ltd</name>
+      <Point>
+        <coordinates>-2.59900845,49.43184036,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>AIRFLYTECH IKE</name>
+      <Point>
+        <coordinates>25.17654729,35.33969047,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Airmatec AG</name>
+      <Point>
+        <coordinates>7.503564,46.911593,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name />
+      <Point>
+        <coordinates>153.50924749,-28.1603934,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Alpha Aviation Co. Ltd.</name>
+      <Point>
+        <coordinates>139.743638,35.64516,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Alpine Aviation</name>
+      <Point>
+        <coordinates>-121.0090159,39.2226985,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>AMT AVIATION PVT LTD</name>
+      <Point>
+        <coordinates>78.47100994,17.45056302,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Arapahoe Aero</name>
+      <Point>
+        <coordinates>-104.840055,39.574954,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Ardex Aviation Maintenance GmbH</name>
+      <Point>
+        <coordinates>12.431531,52.917771,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Asia Pacific Flight Training Academy LTD.</name>
+      <Point>
+        <coordinates>78.433558,17.238692,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Asian Aerospace Services Ltd.</name>
+      <Point>
+        <coordinates>100.568641,13.756622,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>ATA Distribution</name>
+      <Point>
+        <coordinates>4.89791698,43.90273746,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Auric Avionics &amp; Instruments</name>
+      <Point>
+        <coordinates>-90.02334681,30.03591781,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Aviation Technic ApS</name>
+      <Point>
+        <coordinates>9.14952636,55.73602159,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Isaac Capua</name>
+      <Point>
+        <coordinates>-79.3711947,43.8641746,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Ayjet</name>
+      <Point>
+        <coordinates>28.83382311,40.99224174,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Blue Demon Aviation</name>
+      <Point>
+        <coordinates>145.09131602,-37.97412521,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Blue Team Flight School S.L.U.</name>
+      <Point>
+        <coordinates>-16.57220843,28.04698472,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>CETC Wuhu</name>
+      <Point>
+        <coordinates>118.652469,31.098885,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Joe Chennault</name>
+      <Point>
+        <coordinates>-115.20341956,36.20959958,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Chimes Aviation Pvt.Ltd.</name>
+      <Point>
+        <coordinates>74.86672862,24.4282348,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Command Aviation</name>
+      <Point>
+        <coordinates>-122.5024777,48.7896681,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Continental Motors</name>
+      <Point>
+        <coordinates>-87.8756445,30.4724379,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Daytona Aircraft Services</name>
+      <Point>
+        <coordinates>-81.057047,29.1867671,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Daniel Castleberry</name>
+      <Point>
+        <coordinates>-92.48394172,34.59011511,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Ed Grindrod</name>
+      <Point>
+        <coordinates>-0.952231,53.277776,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Dedalo Aviacion</name>
+      <Point>
+        <coordinates>-1.038133,39.474313,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Antonios Ziakas</name>
+      <Point>
+        <coordinates>22.97166,40.520419,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name />
+      <Point>
+        <coordinates>25.94499406,40.85678055,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Domenico Calia</name>
+      <Point>
+        <coordinates>12.505636,41.954396,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Dillons Aviation</name>
+      <Point>
+        <coordinates>-77.3794109,35.6311707,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Dominion Aviation Services</name>
+      <Point>
+        <coordinates>-77.520261,37.407767,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Don Davis Aviation</name>
+      <Point>
+        <coordinates>-87.684448,37.807777,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Do-Tec GmbH</name>
+      <Point>
+        <coordinates>10.232363,47.989692,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Egmont Aviation d.o.o.</name>
+      <Point>
+        <coordinates>15.68153309,46.4788962,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Stephanos Mylonakis</name>
+      <Point>
+        <coordinates>24.61895,40.913454,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Epix Aviation</name>
+      <Point>
+        <coordinates>-76.330362,36.665961,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Ethiopian Airlines Group</name>
+      <Point>
+        <coordinates>38.788782,8.98266537,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Euro Flight Maintenance</name>
+      <Point>
+        <coordinates>-1.19800761,50.81606984,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>EVA Flight Training Academy</name>
+      <Point>
+        <coordinates>-121.2966735,38.56512858,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>F.N.Aviation Ltd</name>
+      <Point>
+        <coordinates>34.8281088,32.18132632,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Falcon Aviation Engineering</name>
+      <Point>
+        <coordinates>14.47868689,35.85977055,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>FCSL</name>
+      <Point>
+        <coordinates>-0.2929785,50.832665,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>John Read (CEO)</name>
+      <Point>
+        <coordinates>175.62100526,-40.32333204,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Fixed Wing Aviation Maintenance</name>
+      <Point>
+        <coordinates>-82.01655,27.994619,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Paul Travers</name>
+      <Point>
+        <coordinates>8.228164,47.443629,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lucas Tisdall</name>
+      <Point>
+        <coordinates>153.01417472,-27.5700044,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Tino Casellini</name>
+      <Point>
+        <coordinates>8.573756,47.45344,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>FlightLevel Aviation</name>
+      <Point>
+        <coordinates>-71.176515,42.187452,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Flugvélaverkstæði Íslands</name>
+      <Point>
+        <coordinates>-21.94377568,64.13504626,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Feseck</name>
+      <Point>
+        <coordinates>8.189564,52.488852,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Fly-Coop Aviation Services Ltd.</name>
+      <Point>
+        <coordinates>17.60972545,46.24242076,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Ronny Hansen</name>
+      <Point>
+        <coordinates>9.2183044,59.5652413,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Future Sky Oy</name>
+      <Point>
+        <coordinates>27.78685494,63.01065274,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>G.A. AVIATION SERVICES S.A.</name>
+      <Point>
+        <coordinates>23.3667132,37.98183042,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>General Aviation Service Aps</name>
+      <Point>
+        <coordinates>12.12532986,55.59432785,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Bertrand Bril</name>
+      <Point>
+        <coordinates>3.212833,50.821283,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Thomas Brditschka</name>
+      <Point>
+        <coordinates>14.332776,48.139522,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Infinity Aviation</name>
+      <Point>
+        <coordinates>-71.5215726,42.7820053,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Noah Matisoff</name>
+      <Point>
+        <coordinates>-122.86397491,45.77192032,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>J. A. Air Center</name>
+      <Point>
+        <coordinates>-88.4636243,41.7651838,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Japan General Aviation</name>
+      <Point>
+        <coordinates>130.717347,31.802679,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>JCA</name>
+      <Point>
+        <coordinates>126.294149,36.594283,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>JetNEXA</name>
+      <Point>
+        <coordinates>-111.67816474,33.31426426,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>King Airways Ltd.</name>
+      <Point>
+        <coordinates>-114.36657332,51.09831145,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lift Academy</name>
+      <Point>
+        <coordinates>-86.21897073,39.91761042,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Jim Boothe</name>
+      <Point>
+        <coordinates>-94.85648179,29.26342858,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Jim Boothe</name>
+      <Point>
+        <coordinates>-78.9318176,33.66799097,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Light Plane Maintenance Ltd</name>
+      <Point>
+        <coordinates>36.43619699,-0.7250903,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name />
+      <Point>
+        <coordinates>12.78578,47.293104,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>M.R.O. Aviation Pte Ltd</name>
+      <Point>
+        <coordinates>103.86825913,1.41298304,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name />
+      <Point>
+        <coordinates>4.55000793,51.55562842,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Max Air Service LLC</name>
+      <Point>
+        <coordinates>-111.73242317,33.45303148,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>MDS Aviation</name>
+      <Point>
+        <coordinates>-7.466548,33.593767,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Mecanair</name>
+      <Point>
+        <coordinates>7.41033,47.182393,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Midwest AvTech</name>
+      <Point>
+        <coordinates>-89.1447481,41.3546999,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Midwest Corporate Air</name>
+      <Point>
+        <coordinates>-83.7596557,40.3611643,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Michael Bundey</name>
+      <Point>
+        <coordinates>-1.663258,53.865289,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Patrick Abel</name>
+      <Point>
+        <coordinates>-81.58331035,28.70432833,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>MyFlight LLC</name>
+      <Point>
+        <coordinates>-111.66236216,40.14027604,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Norrønafly Rakkestad AS</name>
+      <Point>
+        <coordinates>11.34253826,59.39937807,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Antonio Mastrangelo (DOM)</name>
+      <Point>
+        <coordinates>-73.40846753,45.52841797,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Oman Aviation Academy SAOC</name>
+      <Point>
+        <coordinates>56.61138509,24.39751388,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Pegasus Flight Center Ltd.</name>
+      <Point>
+        <coordinates>33.60774258,34.8724157,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name />
+      <Point>
+        <coordinates>27.926395,-25.93778,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Laurant Gauthier</name>
+      <Point>
+        <coordinates>8.861377,52.220531,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Preflight / 08 Aerosystem</name>
+      <Point>
+        <coordinates>16.92931728,58.78725873,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Premier Aircraft Sales</name>
+      <Point>
+        <coordinates>-80.1735099,26.1951732,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Premier Aircraft Sales</name>
+      <Point>
+        <coordinates>-97.352906,32.81312,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Professione Volare - Airways Aviation</name>
+      <Point>
+        <coordinates>12.07077604,44.19891361,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Qatar Aeronautical Academy</name>
+      <Point>
+        <coordinates>51.568986,25.279131,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Adrian Vasilache</name>
+      <Point>
+        <coordinates>28.612679,43.986733,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Roeder</name>
+      <Point>
+        <coordinates>-3.77146276,40.36658446,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Alfonso Martínez</name>
+      <Point>
+        <coordinates>1.166944,41.147222,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name />
+      <Point>
+        <coordinates>77.12426473,28.48931247,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Signature Aviation EGE</name>
+      <Point>
+        <coordinates>-106.90962499,39.64116656,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Skyservice</name>
+      <Point>
+        <coordinates>-121.202537,44.093342,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Southern Maine Aviation</name>
+      <Point>
+        <coordinates>-70.7106018,43.4010845,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name />
+      <Point>
+        <coordinates>-1.551295,51.4773,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Southtec Aviation</name>
+      <Point>
+        <coordinates>-80.5135024,35.6886093,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Special Services Corp</name>
+      <Point>
+        <coordinates>-82.3517668,34.8528774,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Star Aviation</name>
+      <Point>
+        <coordinates>6.145017,31.681398,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Jaime Steel-Potter</name>
+      <Point>
+        <coordinates>-84.40138335,39.91131365,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Rudi Beyltiens</name>
+      <Point>
+        <coordinates>4.4608734,51.188746,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Sweet Aviation</name>
+      <Point>
+        <coordinates>-85.152641,41.140575,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Täby Air Maintenance AB</name>
+      <Point>
+        <coordinates>15.04647434,59.22596876,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Take Flight Aviation</name>
+      <Point>
+        <coordinates>-74.260056,41.514324,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Texas Flight Maintenance</name>
+      <Point>
+        <coordinates>-95.551163,30.0701768,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Think'N Fly Africa</name>
+      <Point>
+        <coordinates>-7.65919123,33.56419861,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Thoroughbred Aviation</name>
+      <Point>
+        <coordinates>-84.600591,38.032671,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Three Wing Flying Services</name>
+      <Point>
+        <coordinates>-73.1280588,41.1632356,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name />
+      <Point>
+        <coordinates>-80.38351486,43.45367663,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Triple J Aviation Engineering Ltd</name>
+      <Point>
+        <coordinates>-1.30850369,51.83348934,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Urbe Aero</name>
+      <Point>
+        <coordinates>16.258048,47.84213,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Wanfeng Aircraft Industry Co., Ltd</name>
+      <Point>
+        <coordinates>121.013959,29.447813,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Waterford Aviation</name>
+      <Point>
+        <coordinates>-83.42109996,42.66255666,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Wilhelm Tank GmbH&amp;CO. Mariensiel KG</name>
+      <Point>
+        <coordinates>8.05070435,53.50753625,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Eelco Wagner</name>
+      <Point>
+        <coordinates>5.517088,52.454502,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>M Stryczynski</name>
+      <Point>
+        <coordinates>17.9554354,53.1127745,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>XU Aviation</name>
+      <Point>
+        <coordinates>-81.162283,43.0347986,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Brett Zefting</name>
+      <Point>
+        <coordinates>-122.53136072,48.79270598,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>
