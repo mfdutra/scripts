@@ -1,0 +1,45 @@
+[Unit]
+Description=ADS-B position recorder (adsb-tracer)
+Wants=network-online.target
+After=network-online.target dump1090-fa.service
+
+[Service]
+Type=simple
+User=adsb-tracer
+Group=adsb-tracer
+
+# Edit these to suit. RECORDS is only used to create the file; changing it
+# later makes the recorder refuse to start, so move the old file away first.
+Environment=ADSB_HOST=127.0.0.1
+Environment=ADSB_RECORDS=10000000
+ExecStart=/usr/local/bin/adsb-tracer ${ADSB_HOST} --file /var/lib/adsb-tracer/tracks.ring --records ${ADSB_RECORDS}
+
+# /var/lib/adsb-tracer, owned by the service user and readable by everyone
+# so adsb-kml can be run as a normal user.
+StateDirectory=adsb-tracer
+StateDirectoryMode=0755
+
+# SIGTERM makes the recorder save its header and fsync before exiting.
+KillSignal=SIGTERM
+TimeoutStopSec=15
+Restart=always
+RestartSec=5
+
+# Hardening
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+RestrictNamespaces=yes
+LockPersonality=yes
+MemoryDenyWriteExecute=yes
+CapabilityBoundingSet=
+SystemCallArchitectures=native
+
+[Install]
+WantedBy=multi-user.target

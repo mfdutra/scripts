@@ -31,6 +31,44 @@ Only DF17 airborne position messages are recorded. A position is stored only whe
 
 Positions without a known geometric altitude are skipped. That usually costs only the first second or two of each track. Surface positions are not recorded.
 
+### Run as a systemd service (Raspberry Pi)
+
+[systemd/adsb-tracer.service](systemd/adsb-tracer.service) runs the recorder at boot as an unprivileged `adsb-tracer` user. It writes to `/var/lib/adsb-tracer/tracks.ring`. Set `ADSB_HOST` and `ADSB_RECORDS` in the unit before installing.
+
+Build for the Pi on the Mac, then copy the binaries and the unit across:
+
+```bash
+cargo zigbuild --release --target aarch64-unknown-linux-musl
+```
+
+```bash
+scp target/aarch64-unknown-linux-musl/release/adsb-{tracer,kml} systemd/adsb-tracer.service pi:
+```
+
+On the Pi:
+
+```bash
+sudo useradd --system --no-create-home --shell /usr/sbin/nologin adsb-tracer
+```
+
+```bash
+sudo install -m 755 adsb-tracer adsb-kml /usr/local/bin/
+```
+
+```bash
+sudo install -m 644 adsb-tracer.service /etc/systemd/system/
+```
+
+```bash
+sudo systemctl daemon-reload && sudo systemctl enable --now adsb-tracer
+```
+
+Check it with `journalctl -u adsb-tracer -f`. Stopping the service (`systemctl stop`) sends SIGTERM, so the ring file is closed cleanly. The data directory is world-readable, so you can export without sudo:
+
+```bash
+adsb-kml /var/lib/adsb-tracer/tracks.ring -o tracks.kml
+```
+
 ## Export KML
 
 ```bash
