@@ -1,9 +1,10 @@
 # adsb-tracer
 
-Two tools for recording ADS-B positions from a dump1090 receiver and viewing them in Google Earth.
+Tools for recording ADS-B positions from a dump1090 receiver and viewing them.
 
 - **`adsb-tracer`** connects to dump1090's Beast binary output (port 30005) and stores each position in a fixed-size ring buffer file.
-- **`adsb-kml`** reads that file and writes all positions as KML points.
+- **`adsb-png`** plots that file as a PNG over a Natural Earth outline map, coloured by altitude. This copes with millions of points.
+- **`adsb-kml`** writes all positions as KML points for Google Earth. Google Earth struggles with large files, so use `adsb-png` for those.
 
 ## Build
 
@@ -42,7 +43,7 @@ cargo zigbuild --release --target aarch64-unknown-linux-musl
 ```
 
 ```bash
-scp target/aarch64-unknown-linux-musl/release/adsb-{tracer,kml} systemd/adsb-tracer.service pi:
+scp target/aarch64-unknown-linux-musl/release/adsb-{tracer,png,kml} systemd/adsb-tracer.service fetch-naturalearth.sh pi:
 ```
 
 On the Pi:
@@ -52,7 +53,7 @@ sudo useradd --system --no-create-home --shell /usr/sbin/nologin adsb-tracer
 ```
 
 ```bash
-sudo install -m 755 adsb-tracer adsb-kml /usr/local/bin/
+sudo install -m 755 adsb-tracer adsb-png adsb-kml /usr/local/bin/
 ```
 
 ```bash
@@ -68,6 +69,29 @@ Check it with `journalctl -u adsb-tracer -f`. Stopping the service (`systemctl s
 ```bash
 adsb-kml /var/lib/adsb-tracer/tracks.ring -o tracks.kml
 ```
+
+## Plot a PNG map
+
+```bash
+adsb-png /var/lib/adsb-tracer/tracks.ring -o tracks.png
+```
+
+- By default the map fits the data. It ignores the outermost 0.1 % of positions so a few stray points don't zoom it out, then adds a 5 % margin.
+- To get the same frame every time (for example, to compare days), use `--center 37.558,-122.041 --radius-km 300`.
+- `--width` sets the image width (default 2000 px); the height follows the map's aspect ratio. `--point-size` sets the dot size (default 1 px).
+- `--below ALT` plots only traffic below an altitude; `--above ALT` plots only traffic at or above it. You can't use both at once. The unit is required: `--below 10000ft` or `--above 3000m`. The map fits to the filtered points, and the filter is noted in the image footer.
+- Each 3,000 ft altitude band has its own colour, running from red (0–3,000 ft) through the rainbow to violet (42,000 ft and above). A legend sits in the top-left corner.
+- Positions are drawn from high to low altitude, so low traffic around airports stays on top. Coastline, lakes and borders are drawn over the points; roads go underneath.
+
+### Map data
+
+The base map uses [Natural Earth](https://www.naturalearthdata.com) 10m shapefiles, which are public domain. Download them once with:
+
+```bash
+sudo ./fetch-naturalearth.sh
+```
+
+This puts about 30 MB in `/usr/local/share/adsb-tracer/naturalearth`, which is where `adsb-png` looks by default. Use `--map-dir` to point elsewhere. Pass `--no-roads` to skip the 14 MB roads layer. Without the map files, `adsb-png` prints a warning and draws the points on a plain background.
 
 ## Export KML
 
