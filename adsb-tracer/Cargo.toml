@@ -1,0 +1,10 @@
+[package]
+name = "adsb-tracer"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.105"
+clap = { version = "4.6.10", features = ["derive"] }
+rs1090 = "0.8.1"
+signal-hook = "0.4.6"
