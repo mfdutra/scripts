@@ -3,6 +3,7 @@
 
 use std::net::{IpAddr, Ipv4Addr, Ipv6Addr, SocketAddr};
 use std::process::ExitCode;
+use std::io::Write;
 use std::time::Duration;
 
 use anyhow::{Context, Result, anyhow, bail};
@@ -15,6 +16,7 @@ use aws_sdk_route53::types::{
 };
 use clap::Parser;
 use futures::future::{join_all, try_join_all};
+use log::{LevelFilter, debug, error, info, warn};
 use tokio::io::AsyncReadExt;
 use tokio::net::{TcpStream, lookup_host};
 use tokio::time::timeout;
@@ -60,6 +62,10 @@ struct Args {
     /// Show what would change without touching Route 53
     #[arg(short = 'n', long)]
     dry_run: bool,
+
+    /// Also log when nothing changed and other details
+    #[arg(short, long)]
+    verbose: bool,
 }
 
 #[derive(Clone, Copy, PartialEq, Debug)]
@@ -201,10 +207,11 @@ async fn run(args: Args) -> Result<()> {
         .await
         .into_iter()
         .filter_map(|(f, r)| {
-            r.inspect_err(|e| eprintln!("aws-dns-myip: warning: no {f:?} address: {e:#}"))
+            r.inspect_err(|e| warn!("no {f:?} address: {e:#}"))
                 .ok()
                 .map(|ip| (f, ip))
         })
+        .inspect(|(f, ip)| debug!("public {f:?} address is {ip}"))
         .collect();
     if found.is_empty() {
         bail!("could not determine any public address");
@@ -233,19 +240,24 @@ async fn run(args: Args) -> Result<()> {
             let rr_type = f.rr_type();
             match current {
                 Some((values, ttl)) if values == [ip.to_string()] && ttl == Some(args.ttl) => {
-                    println!("{} {rr_type} {ip} (unchanged)", args.hostname);
+                    debug!("{} {rr_type} {ip} (unchanged)", args.hostname);
                     None
                 }
                 current => {
                     let old = current.map_or("none".to_owned(), |(v, _)| v.join(","));
-                    println!("{} {rr_type} {old} -> {ip}", args.hostname);
+                    let note = if args.dry_run { " (dry run)" } else { "" };
+                    info!("{} {rr_type} {old} -> {ip}{note}", args.hostname);
                     Some(upsert(&args.hostname, rr_type, ip, args.ttl))
                 }
             }
         })
         .collect::<Result<_>>()?;
 
-    if changes.is_empty() || args.dry_run {
+    if changes.is_empty() {
+        debug!("no changes needed for {}", args.hostname);
+        return Ok(());
+    }
+    if args.dry_run {
         return Ok(());
     }
 
@@ -264,17 +276,38 @@ async fn run(args: Args) -> Result<()> {
         .context("cannot update records")?;
 
     if let Some(info) = out.change_info() {
-        println!("submitted change {} ({})", info.id(), info.status());
+        info!("submitted change {} ({})", info.id(), info.status());
     }
     Ok(())
 }
 
+/// Log to stderr as "2026-12-16 09:41:07 INFO  message", in local time.
+/// Only this crate logs at the chosen level; dependencies log warnings and up.
+fn init_logging(verbose: bool) {
+    let level = if verbose { LevelFilter::Debug } else { LevelFilter::Info };
+    env_logger::Builder::new()
+        .filter_level(LevelFilter::Warn)
+        .filter_module(module_path!(), level)
+        .format(|buf, record| {
+            writeln!(
+                buf,
+                "{} {:<5} {}",
+                chrono::Local::now().format("%Y-%m-%d %H:%M:%S"),
+                record.level(),
+                record.args()
+            )
+        })
+        .init();
+}
+
 #[tokio::main]
 async fn main() -> ExitCode {
-    match run(Args::parse()).await {
+    let args = Args::parse();
+    init_logging(args.verbose);
+    match run(args).await {
         Ok(()) => ExitCode::SUCCESS,
         Err(e) => {
-            eprintln!("aws-dns-myip: {e:#}");
+            error!("{e:#}");
             ExitCode::FAILURE
         }
     }
